@@ -1,0 +1,589 @@
+{
+  "version": 1,
+  "frameWidth": 64,
+  "frameHeight": 96,
+  "anchor": [
+    29,
+    88
+  ],
+  "bodyHeight": 78,
+  "defaultFacing": "right",
+  "characters": {
+    "0": {
+      "id": "character_00",
+      "portrait": "portraits/character_00.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_00_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_00_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_00_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_00_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_00_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "1": {
+      "id": "character_01",
+      "portrait": "portraits/character_01.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_01_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_01_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_01_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_01_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_01_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "2": {
+      "id": "character_02",
+      "portrait": "portraits/character_02.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_02_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_02_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_02_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_02_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_02_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "3": {
+      "id": "character_03",
+      "portrait": "portraits/character_03.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_03_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_03_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_03_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_03_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_03_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "4": {
+      "id": "character_04",
+      "portrait": "portraits/character_04.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_04_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_04_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_04_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_04_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_04_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "5": {
+      "id": "character_05",
+      "portrait": "portraits/character_05.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_05_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_05_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_05_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_05_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_05_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "6": {
+      "id": "character_06",
+      "portrait": "portraits/character_06.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_06_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_06_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_06_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_06_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_06_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "7": {
+      "id": "character_07",
+      "portrait": "portraits/character_07.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_07_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_07_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_07_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_07_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_07_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "8": {
+      "id": "character_08",
+      "portrait": "portraits/character_08.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_08_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_08_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_08_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_08_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_08_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "9": {
+      "id": "character_09",
+      "portrait": "portraits/character_09.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_09_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_09_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_09_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_09_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_09_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "10": {
+      "id": "character_10",
+      "portrait": "portraits/character_10.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_10_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_10_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_10_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_10_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_10_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "11": {
+      "id": "character_11",
+      "portrait": "portraits/character_11.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_11_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_11_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_11_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_11_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_11_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "12": {
+      "id": "character_12",
+      "portrait": "portraits/character_12.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_12_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_12_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_12_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_12_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_12_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "13": {
+      "id": "character_13",
+      "portrait": "portraits/character_13.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_13_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_13_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_13_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_13_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_13_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "14": {
+      "id": "character_14",
+      "portrait": "portraits/character_14.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_14_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_14_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_14_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_14_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_14_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    },
+    "15": {
+      "id": "character_15",
+      "portrait": "portraits/character_15.webp",
+      "animations": {
+        "idle": {
+          "file": "sprites/character_15_idle.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "walk": {
+          "file": "sprites/character_15_walk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "phone": {
+          "file": "sprites/character_15_phone.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "smoke": {
+          "file": "sprites/character_15_smoke.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        },
+        "talk": {
+          "file": "sprites/character_15_talk.webp",
+          "frames": 8,
+          "fps": 4,
+          "loop": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neon Tower 캐릭터 에셋</title>
+<style>body{margin:24px;background:#101827;color:#def;font:14px sans-serif}article{border:1px solid #426;padding:14px;margin:14px 0;display:flex;gap:14px;flex-wrap:wrap;align-items:center}.portrait{width:80px;height:80px;image-rendering:pixelated}figure{margin:0;text-align:center}.sprite{width:64px;height:96px;image-rendering:pixelated;background-repeat:no-repeat}a{color:#6ef}</style>
+<h1>캐릭터 에셋 미리보기</h1><p>같은 ID의 초상화와 전신 동작을 비교합니다. 기본 시점은 오른쪽입니다.</p><a href="README.md">수정 방법</a><main></main>
+<script type="module">
+const m=await fetch('manifest.json').then(r=>r.json()),all=[];
+for(const char of Object.values(m.characters)){
+ const article=document.createElement('article');
+ const title=document.createElement('strong');title.textContent=char.id;article.append(title);
+ const img=document.createElement('img');img.className='portrait';img.src=char.portrait;article.append(img);
+ for(const [name,a]of Object.entries(char.animations)){
+ const fig=document.createElement('figure'),sp=document.createElement('div'),label=document.createElement('figcaption');
+ sp.className='sprite';sp.style.backgroundImage='url('+a.file+')';label.textContent=name;fig.append(sp,label);article.append(fig);all.push([sp,a]);
+ }document.querySelector('main').append(article);
+}function frame(t){for(const [sp,a]of all)sp.style.backgroundPosition=-(Math.floor(t/1000*a.fps)%a.frames)*m.frameWidth+'px 0';requestAnimationFrame(frame)}requestAnimationFrame(frame);
+</script>
