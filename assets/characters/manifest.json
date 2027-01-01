@@ -22,7 +22,7 @@
         "walk": {
           "file": "sprites/character_00_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -58,7 +58,7 @@
         "walk": {
           "file": "sprites/character_01_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -94,7 +94,7 @@
         "walk": {
           "file": "sprites/character_02_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -123,32 +123,32 @@
       "animations": {
         "idle": {
           "file": "sprites/character_03_idle.webp",
-          "frames": 1,
-          "fps": 1,
+          "frames": 8,
+          "fps": 4,
           "loop": true
         },
         "walk": {
           "file": "sprites/character_03_walk.webp",
-          "frames": 4,
-          "fps": 6,
+          "frames": 8,
+          "fps": 7,
           "loop": true
         },
         "phone": {
           "file": "sprites/character_03_phone.webp",
-          "frames": 1,
-          "fps": 1,
+          "frames": 8,
+          "fps": 4,
           "loop": true
         },
         "smoke": {
           "file": "sprites/character_03_smoke.webp",
-          "frames": 1,
-          "fps": 1,
+          "frames": 8,
+          "fps": 4,
           "loop": true
         },
         "talk": {
           "file": "sprites/character_03_talk.webp",
-          "frames": 1,
-          "fps": 1,
+          "frames": 8,
+          "fps": 4,
           "loop": true
         }
       }
@@ -166,7 +166,7 @@
         "walk": {
           "file": "sprites/character_04_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -202,7 +202,7 @@
         "walk": {
           "file": "sprites/character_05_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -238,7 +238,7 @@
         "walk": {
           "file": "sprites/character_06_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -274,7 +274,7 @@
         "walk": {
           "file": "sprites/character_07_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -310,7 +310,7 @@
         "walk": {
           "file": "sprites/character_08_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -346,7 +346,7 @@
         "walk": {
           "file": "sprites/character_09_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -382,7 +382,7 @@
         "walk": {
           "file": "sprites/character_10_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -418,7 +418,7 @@
         "walk": {
           "file": "sprites/character_11_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -454,7 +454,7 @@
         "walk": {
           "file": "sprites/character_12_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -490,7 +490,7 @@
         "walk": {
           "file": "sprites/character_13_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -526,7 +526,7 @@
         "walk": {
           "file": "sprites/character_14_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
@@ -562,7 +562,7 @@
         "walk": {
           "file": "sprites/character_15_walk.webp",
           "frames": 8,
-          "fps": 4,
+          "fps": 7,
           "loop": true
         },
         "phone": {
