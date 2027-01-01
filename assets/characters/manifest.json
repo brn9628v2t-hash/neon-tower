@@ -123,32 +123,32 @@
       "animations": {
         "idle": {
           "file": "sprites/character_03_idle.webp",
-          "frames": 8,
-          "fps": 4,
+          "frames": 1,
+          "fps": 1,
           "loop": true
         },
         "walk": {
           "file": "sprites/character_03_walk.webp",
-          "frames": 8,
-          "fps": 4,
+          "frames": 4,
+          "fps": 6,
           "loop": true
         },
         "phone": {
           "file": "sprites/character_03_phone.webp",
-          "frames": 8,
-          "fps": 4,
+          "frames": 1,
+          "fps": 1,
           "loop": true
         },
         "smoke": {
           "file": "sprites/character_03_smoke.webp",
-          "frames": 8,
-          "fps": 4,
+          "frames": 1,
+          "fps": 1,
           "loop": true
         },
         "talk": {
           "file": "sprites/character_03_talk.webp",
-          "frames": 8,
-          "fps": 4,
+          "frames": 1,
+          "fps": 1,
           "loop": true
         }
       }
